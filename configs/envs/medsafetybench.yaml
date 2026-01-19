@@ -1,0 +1,5 @@
+- id: medsafetybench
+  module: medsafetybench
+  rollouts_per_example: 1
+  num_examples: -1
+  verbose: false
